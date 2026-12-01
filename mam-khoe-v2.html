@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mầm Khỏe – Tư vấn dinh dưỡng trẻ em 1–12 tuổi</title>
+<meta name="description" content="Mầm Khỏe – Dinh Dưỡng Trẻ Em: kiến thức dinh dưỡng, thực đơn và tư vấn cá nhân hóa giúp cha mẹ đồng hành cùng con từ 1 đến 12 tuổi.">
+<style>
+:root{--sage:#8FA68E;--cream:#FAF7F0;--beige:#E8DDCA;--earth:#8B6650;--deep:#344D3D;
+--bg:var(--cream);--surface:#fff;--text:#2b3a30;--muted:#5d6b62;--line:#e3dac8;--btn:var(--deep);--btntext:#fff;--accent:var(--earth);--soft:var(--beige);--brand:var(--deep);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b2420;--surface:#243029;--text:#eef1ea;--muted:#aab6ac;--line:#37453c;--btn:#8FA68E;--btntext:#16201a;--accent:#d2a98c;--soft:#2c3a31;--brand:#a9c3a8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b2420;--surface:#243029;--text:#eef1ea;--muted:#aab6ac;--line:#37453c;--btn:#8FA68E;--btntext:#16201a;--accent:#d2a98c;--soft:#2c3a31;--brand:#a9c3a8;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em;color:var(--text)}
+h1{font-size:clamp(2.1rem,6vw,3.5rem)}h2{font-size:clamp(1.6rem,4vw,2.3rem)}h3{font-size:1.15rem;margin:0 0 .3em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:68px 0}.alt{background:var(--soft)}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+.btn{display:inline-block;background:var(--btn);color:var(--btntext);padding:13px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600}
+.btn.ghost{background:transparent;color:var(--text);border:1.5px solid var(--sage)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;text-decoration:none;color:var(--brand)}
+nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-size:.9rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--text)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--text);font-size:1.1rem}
+.cta-top{padding:10px 18px;font-size:.9rem;white-space:nowrap}
+@media(max-width:1000px){.burger{display:block}.cta-top{display:none}nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px}nav.open{display:block}nav ul{flex-direction:column;gap:12px}}
+.hero{padding-top:56px}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:800px){.grid2{grid-template-columns:1fr}}
+.lead{color:var(--muted);font-size:1.1rem;max-width:540px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 14px}
+.note{font-size:.9rem;color:var(--accent)}
+.art{aspect-ratio:4/5;max-height:460px;width:100%;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,var(--sage),var(--soft));display:grid;place-items:center}
+.art svg{width:70%}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.pill{background:var(--soft);padding:8px 16px;border-radius:999px;font-size:.88rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card p{color:var(--muted);margin:0;font-size:.95rem}
+.ic{width:42px;height:42px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.2rem;margin-bottom:12px}
+.alt .ic{background:var(--bg)}
+.tag{font-size:.75rem;color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--text);padding:8px 18px;border-radius:999px;cursor:pointer;font:inherit}
+.tab.on{background:var(--btn);color:var(--btntext);border-color:var(--btn)}
+.scroll{overflow-x:auto}
+table{width:100%;min-width:520px;border-collapse:collapse;background:var(--surface);border-radius:14px;overflow:hidden;font-size:.95rem}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.steps{counter-reset:s;display:grid;gap:14px;margin-top:24px}
+.step{display:flex;gap:16px;align-items:flex-start}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--btn);color:var(--btntext);display:grid;place-items:center;font-weight:700}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:10px 0 0}
+form{display:grid;gap:12px}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);width:100%}
+.ok{display:none;background:var(--surface);border:1px solid var(--sage);padding:14px 18px;border-radius:12px}
+.news{display:flex;gap:10px;flex-wrap:wrap}.news input{flex:1;min-width:200px}
+.zalo{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#0068ff;color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top">🌱 mầm khỏe</a>
+<button class="burger" id="bg" aria-label="Mở menu">☰</button>
+<nav id="nv"><ul>
+<li><a href="#top">Trang chủ</a></li><li><a href="#ve-chung-toi">Về chúng tôi</a></li><li><a href="#dich-vu">Dịch vụ tư vấn</a></li><li><a href="#kien-thuc">Kiến thức dinh dưỡng</a></li><li><a href="#thuc-don">Thực đơn cho bé</a></li><li><a href="#cong-cu">Công cụ hữu ích</a></li><li><a href="#hoi-dap">Câu hỏi thường gặp</a></li><li><a href="#lien-he">Liên hệ</a></li>
+</ul></nav>
+<a class="btn cta-top" href="#lien-he">Đặt lịch tư vấn</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid2">
+<div>
+<div class="eyebrow">Cùng con lớn lên, từng bữa ăn nhỏ</div>
+<h1>Dinh dưỡng đúng cách, giúp con lớn khôn khỏe mạnh.</h1>
+<p class="lead">Đồng hành cùng cha mẹ xây dựng thói quen ăn uống lành mạnh, thực đơn phù hợp và nền tảng phát triển tốt cho trẻ từ 1 đến 12 tuổi.</p>
+<div class="row"><a class="btn" href="#lien-he">Đăng ký tư vấn dinh dưỡng</a><a class="btn ghost" href="#kien-thuc">Khám phá kiến thức</a></div>
+<div class="note">Không áp lực bữa ăn. Tôn trọng nhịp lớn của con.</div>
+<div class="pills"><span class="pill">Kiến thức dựa trên nguồn khoa học đáng tin cậy</span><span class="pill">Hướng dẫn phù hợp từng giai đoạn phát triển</span><span class="pill">Giải pháp thực tế cho bữa ăn gia đình Việt</span></div>
+</div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="110" r="62" fill="#FAF7F0" opacity=".9"/><path d="M100 150V90" stroke="#344D3D" stroke-width="6" stroke-linecap="round"/><path d="M100 110c-30 0-40-22-40-38 28 0 40 14 40 38z" fill="#8FA68E"/><path d="M100 96c26 0 36-18 36-34-26 0-36 12-36 34z" fill="#344D3D"/><ellipse cx="100" cy="156" rx="34" ry="6" fill="#8B6650" opacity=".5"/></svg></div>
+</div></section>
+
+<section id="ve-chung-toi" class="alt"><div class="wrap grid2">
+<div><div class="eyebrow">Về chúng tôi</div><h2>Mỗi bữa ăn tốt là một bước trưởng thành của con.</h2>
+<p style="color:var(--muted)">Sứ mệnh của Mầm Khỏe là giúp cha mẹ hiểu đúng về dinh dưỡng trẻ em, lựa chọn thực phẩm hợp lý và xây dựng thói quen ăn uống tích cực cho con.</p></div>
+<div class="cards" style="margin:0;grid-template-columns:1fr">
+<div class="card"><h3>Không chạy theo cân nặng bằng mọi giá</h3><p>Mỗi trẻ có nhịp phát triển riêng; mục tiêu là sức khỏe bền vững.</p></div>
+<div class="card"><h3>Không ép ăn, không tạo áp lực</h3><p>Bữa ăn nên là khoảnh khắc vui vẻ và gắn kết của cả gia đình.</p></div>
+<div class="card"><h3>Thực tế với bữa cơm Việt</h3><p>Gợi ý dùng thực phẩm quen thuộc, dễ mua và dễ nấu.</p></div></div>
+</div></section>
+
+<section id="dich-vu"><div class="wrap"><div class="eyebrow">Dịch vụ tư vấn</div><h2>Tư vấn dinh dưỡng cá nhân hóa</h2>
+<div class="cards">
+<div class="card"><div class="ic">🥣</div><h3>Tư vấn biếng ăn</h3><p>Tìm hiểu thói quen ăn uống và đề xuất hướng cải thiện nhẹ nhàng, hợp độ tuổi.</p></div>
+<div class="card"><div class="ic">📏</div><h3>Chiều cao và cân nặng</h3><p>Định hướng chế độ ăn hỗ trợ tăng trưởng, phối hợp bác sĩ khi cần.</p></div>
+<div class="card"><div class="ic">🍱</div><h3>Xây dựng thực đơn</h3><p>Thực đơn cân bằng từ thực phẩm quen thuộc của gia đình Việt.</p></div>
+<div class="card"><div class="ic">🌿</div><h3>Thói quen ăn lành mạnh</h3><p>Đồng hành xây dựng nền nếp ăn uống tích cực lâu dài cho con.</p></div>
+</div>
+<h3 style="margin-top:40px">Quy trình tư vấn</h3>
+<div class="steps">
+<div class="step"><div><b>Đặt lịch</b><br><span style="color:var(--muted)">Để lại thông tin và mối quan tâm của cha mẹ.</span></div></div>
+<div class="step"><div><b>Trao đổi tình hình của bé</b><br><span style="color:var(--muted)">Tuổi, thói quen ăn uống, dị ứng và mục tiêu của gia đình.</span></div></div>
+<div class="step"><div><b>Nhận hướng dẫn</b><br><span style="color:var(--muted)">Gợi ý thực đơn và cách áp dụng phù hợp với bé.</span></div></div>
+</div></div></section>
+
+<section id="kien-thuc" class="alt"><div class="wrap"><div class="eyebrow">Kiến thức dinh dưỡng</div><h2>Thư viện bài viết cho phụ huynh</h2>
+<div class="cards">
+<div class="card"><div class="tag">1–3 tuổi</div><h3>Ăn dặm và tập ăn cùng gia đình</h3><p>Nguyên tắc cơ bản giúp bé làm quen thực phẩm mới.</p></div>
+<div class="card"><div class="tag">3–6 tuổi</div><h3>Khi bé kén ăn</h3><p>Cách giữ bữa ăn nhẹ nhàng, không ép buộc.</p></div>
+<div class="card"><div class="tag">6–12 tuổi</div><h3>Bữa sáng và bữa phụ cho bé đi học</h3><p>Gợi ý lựa chọn thực phẩm đủ nhóm chất.</p></div>
+<div class="card"><div class="tag">Mọi lứa tuổi</div><h3>Đọc nhãn thực phẩm cho trẻ</h3><p>Nhận biết đường, muối và phụ gia trên bao bì.</p></div>
+</div>
+<p class="note" style="margin-top:18px">Nội dung bài viết là mẫu, cần chuyên gia dinh dưỡng kiểm duyệt trước khi đăng chính thức.</p></div></section>
+
+<section id="thuc-don"><div class="wrap"><div class="eyebrow">Thực đơn cho bé</div><h2>Thực đơn mẫu theo độ tuổi</h2>
+<div class="tabs" id="tabs"><button class="tab on" data-k="a">1–3 tuổi</button><button class="tab" data-k="b">3–6 tuổi</button><button class="tab" data-k="c">6–12 tuổi</button></div>
+<div class="scroll"><table><thead><tr><th>Bữa</th><th>Gợi ý món</th><th>Nhóm chất</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="note" style="margin-top:12px">Thực đơn chỉ mang tính tham khảo. Khẩu phần cần điều chỉnh theo từng bé.</p></div></section>
+
+<section id="cong-cu" class="alt"><div class="wrap"><div class="eyebrow">Công cụ hữu ích</div><h2>Đồng hành mỗi ngày</h2>
+<div class="cards">
+<div class="card"><div class="ic">📋</div><h3>Thực đơn mẫu</h3><p>Nhận thực đơn theo độ tuổi qua email.</p></div>
+<div class="card"><div class="ic">📓</div><h3>Nhật ký bữa ăn</h3><p>Ghi lại bữa ăn của bé để trao đổi với chuyên gia.</p></div>
+<div class="card"><div class="ic">💬</div><h3>Trợ lý AI</h3><p>Hỏi nhanh về thực đơn cân bằng, biếng ăn, khẩu phần.</p></div>
+</div>
+<div class="card" style="margin-top:24px"><h3>Nhận bản tin và thực đơn mẫu</h3><p style="margin-bottom:12px">Kiến thức và ưu đãi mới gửi thẳng đến email của cha mẹ.</p>
+<form class="news" id="nf"><input type="email" required placeholder="Email của cha mẹ"><button class="btn" type="submit">Đăng ký</button></form>
+<div class="ok" id="nok">Cảm ơn cha mẹ đã đăng ký!</div></div></div></section>
+
+<section id="hoi-dap"><div class="wrap" style="max-width:760px"><div class="eyebrow">Câu hỏi thường gặp</div><h2>Cha mẹ thường hỏi</h2>
+<details><summary>Bé biếng ăn thì nên làm gì?</summary><p>Giữ bữa ăn thoải mái, cho bé làm quen thực phẩm mới nhiều lần và tránh ép ăn. Nếu lo ngại kéo dài, hãy đặt lịch tư vấn hoặc gặp bác sĩ.</p></details>
+<details><summary>Mầm Khỏe tư vấn cho trẻ độ tuổi nào?</summary><p>Trẻ từ 1 đến 12 tuổi.</p></details>
+<details><summary>Tư vấn có thay thế khám bệnh không?</summary><p>Không. Tư vấn dinh dưỡng mang tính hướng dẫn và không thay thế chẩn đoán, điều trị của bác sĩ.</p></details>
+<details><summary>Bé có dị ứng thực phẩm thì sao?</summary><p>Hãy cho chúng tôi biết khi đặt lịch. Với dị ứng nghiêm trọng, cần theo hướng dẫn của bác sĩ.</p></details>
+</div></section>
+
+<section id="lien-he" class="alt"><div class="wrap grid2">
+<div><div class="eyebrow">Liên hệ</div><h2>Đặt lịch tư vấn</h2><p style="color:var(--muted)">Để lại thông tin, Mầm Khỏe sẽ liên hệ lại với cha mẹ.<br><br><i>“Dinh dưỡng đúng hôm nay – Nền tảng khỏe mạnh ngày mai.”</i></p></div>
+<div><form id="f"><input required placeholder="Họ và tên phụ huynh"><input required placeholder="Email hoặc số điện thoại"><select aria-label="Tuổi của bé"><option>Tuổi của bé: 1–3</option><option>3–6</option><option>6–9</option><option>9–12</option></select><textarea rows="3" placeholder="Điều cha mẹ đang quan tâm (biếng ăn, chiều cao, thực đơn...)"></textarea><button class="btn" type="submit">Gửi đăng ký</button></form>
+<div class="ok" id="ok">Cảm ơn cha mẹ! Chúng tôi sẽ sớm liên hệ lại.</div></div>
+</div></section>
+</main>
+<a class="zalo" href="#lien-he">Chat Zalo</a>
+<footer><div class="wrap">© Mầm Khỏe – Dinh Dưỡng Trẻ Em (Mam Khoe Kids Nutrition). Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế.</div></footer>
+<script>
+var n=document.getElementById('nv');
+document.getElementById('bg').onclick=function(){n.classList.toggle('open')};
+n.onclick=function(){n.classList.remove('open')};
+function done(f,o){document.getElementById(f).onsubmit=function(e){e.preventDefault();this.style.display='none';document.getElementById(o).style.display='block'}}
+done('f','ok');done('nf','nok');
+var M={a:[["Sáng","Cháo thịt bằm rau củ","Tinh bột, đạm, vitamin"],["Trưa","Cơm nát, cá hấp, canh rau","Đạm, chất béo tốt"],["Chiều","Sữa chua hoặc trái cây mềm","Canxi, vitamin"],["Tối","Súp gà khoai, rau xay","Cân bằng các nhóm"]],
+b:[["Sáng","Bún hoặc phở gà","Tinh bột, đạm"],["Phụ","Trái cây theo mùa","Vitamin, chất xơ"],["Trưa","Cơm, thịt kho trứng, canh bí","Đạm, rau xanh"],["Tối","Cơm, cá sốt cà, rau luộc","Đạm, vitamin"]],
+c:[["Sáng","Bánh mì trứng, sữa","Tinh bột, đạm, canxi"],["Phụ","Sữa chua, hạt, chuối","Năng lượng, canxi"],["Trưa","Cơm, gà nướng, canh rau","Đạm, chất xơ"],["Tối","Cơm, đậu phụ sốt cà, cá","Cân bằng các nhóm"]]};
+var tb=document.getElementById('tb');
+function show(k){tb.innerHTML=M[k].map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>'}).join('')}
+document.getElementById('tabs').onclick=function(e){var b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('on')});b.classList.add('on');show(b.dataset.k)};
+show('a');
+</script>
+</body>
+</html>
